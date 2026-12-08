@@ -1,0 +1,27 @@
+.ard-panel { --ard-ink: #152632; --ard-line: #baccca; --ard-action: #155e60; color: var(--ard-ink); max-width: 65rem; margin-inline: auto; }
+.ard-panel h2 { margin: 0 0 .45rem; font-size: clamp(1.55rem, 3vw, 2.25rem); line-height: 1.2; }
+.ard-panel h3 { font-size: 1.25rem; margin: .25rem 0; }
+.ard-panel p { margin: .55rem 0; line-height: 1.6; }
+.ard-panel .ard-lead { margin: .4rem 0 1.25rem; }
+.ard-stock { padding: clamp(1.2rem,3vw,1.8rem); background: #f1f7f5; border: 1px solid var(--ard-line); border-radius: 1rem; }
+.ard-board,.ard-label { font-weight: 700; font-size: .94rem; }
+.ard-board { color: #356064; }
+.ard-row { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: .9rem 0 .4rem; }
+.ard-btn { display: inline-flex; align-items:center; justify-content:center; min-height: 2.65rem; padding: .55rem 1rem; border-radius: .5rem; border: 1px solid #a3b9b5; background: #fff; color: #234849; font: inherit; font-size: .96rem; font-weight: 650; cursor: pointer; }
+.ard-btn:hover:not(:disabled) { background: #e5f0ed; }
+.ard-btn.ard-main { color:#fff; background: var(--ard-action); border-color:var(--ard-action); }
+.ard-btn.ard-main:hover:not(:disabled) { background:#10494b; }
+.ard-btn:disabled { opacity:.52; cursor:default; }
+.ard-usb, .ard-disclosure { font-size:.94rem; color:#445a5d; }
+.ard-status { padding:.65rem .85rem; border-left:3px solid var(--ard-action); white-space:pre-wrap; overflow-wrap:anywhere; background:#edf5f3; }
+.ard-status[data-kind="error"] { background:#fff2e9; color:#7c311b; border-color:#9d542a; }
+.ard-status[hidden] { display:none; }
+.ard-details { margin-top: .75rem; border:1px solid var(--ard-line); border-radius:.7rem; background:#fff; color:var(--ard-ink); }
+.ard-details > summary { padding:.85rem 1.05rem; font-weight:700; cursor:pointer; }
+.ard-detail-body { padding:0 1.05rem 1rem; }
+.ard-label { display:block; margin:.2rem 0 .5rem; }
+.ard-code { display:block; width:100%; box-sizing:border-box; min-height:17rem; padding:.75rem; resize:vertical; font: .92rem/1.5 Consolas,monospace; color:var(--ard-ink); background:#fafcfb; border:1px solid var(--ard-line); border-radius:.4rem; }
+.ard-link { color:var(--ard-action); text-underline-offset:.18em; font-weight:650; }
+.ard-link + .ard-link { margin-inline-start:.8rem; }
+.ard-btn:focus-visible,.ard-details > summary:focus-visible,.ard-link:focus-visible,.ard-code:focus-visible { outline:3px solid #2d797c;outline-offset:2px; }
+@media (max-width:520px) { .ard-btn { padding:.55rem .7rem; }.ard-stock{padding:1rem;}.ard-code{min-height:15rem;} }

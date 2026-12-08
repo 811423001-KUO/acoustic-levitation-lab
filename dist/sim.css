@@ -1,0 +1,105 @@
+.aw-sim {
+  --aws-ink:#182c49;
+  --aws-muted:#4a5c78;
+  --aws-blue:#3e58b3;
+  --aws-stroke:#d5dfed;
+  color:var(--aws-ink);
+  line-height:1.55;
+}
+.aw-sim *, .aw-sim *::before, .aw-sim *::after { box-sizing:border-box; }
+.aw-sim [hidden] { display:none !important; }
+.aw-sim h3, .aw-sim p, .aw-sim figure, .aw-sim dl, .aw-sim dd { margin:0; }
+.aw-sim .aws-block {
+  padding:clamp(1.05rem,2.6vw,2rem);
+  border:1px solid var(--aws-stroke);
+  background:#fff;
+  border-radius:1.25rem;
+}
+.aw-sim .aws-block + .aws-block { margin-top:1.15rem; }
+.aw-sim h3 { color:var(--aws-ink); font-size:clamp(1.35rem,2.25vw,1.7rem); line-height:1.26; font-weight:720; letter-spacing:-.025em; }
+.aw-sim p { color:var(--aws-muted); font-size:1rem; }
+.aw-sim .aws-intro p { margin-top:.45rem; max-width:74ch; }
+.aw-sim .aws-grid { display:grid; grid-template-columns:minmax(0, .97fr) minmax(0,1.03fr); align-items:start; gap:clamp(1rem,3.2vw,2.9rem); margin-top:1.25rem; }
+.aw-sim .aws-grid > * { min-width:0; }
+.aw-sim .aws-control + .aws-control { margin-top:1.25rem; }
+.aw-sim .aws-control > div:first-child, .aw-sim .aws-limits {
+  display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; flex-wrap:wrap;
+}
+.aw-sim .aws-control label, .aw-sim .aws-label { font-size:1rem; font-weight:680; color:var(--aws-ink); }
+.aw-sim .aws-control output { color:var(--aws-blue); font-size:1.07rem; font-weight:720; font-variant-numeric:tabular-nums; }
+.aw-sim .aws-control input[type=range] {
+  width:100%; display:block; height:1.85rem; margin:0; padding:0; accent-color:var(--aws-blue); cursor:pointer;
+}
+.aw-sim .aws-limits { color:var(--aws-muted); font-size:.82rem; line-height:1.35; }
+.aw-sim .aws-control p { margin-top:.3rem; font-size:.9rem; }
+.aw-sim button { font:inherit; cursor:pointer; }
+.aw-sim button:disabled { cursor:default; }
+.aw-sim .aws-link { background:transparent; color:var(--aws-blue); border:0; padding:.1rem .15rem; text-decoration:underline; text-underline-offset:.2em; font-size:.9rem; }
+.aw-sim :is(button,input,summary):focus-visible { outline:3px solid #677ce1; outline-offset:3px; }
+.aw-sim .aws-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.3rem; margin:1.4rem 0 .75rem; padding:.9rem .1rem; border-block:1px solid var(--aws-stroke); }
+.aw-sim .aws-stats > div { min-width:0; }
+.aw-sim .aws-stats dt { color:var(--aws-muted); font-size:.875rem; }
+.aw-sim .aws-stats dd { font-size:clamp(1rem,1.55vw,1.28rem); font-weight:710; font-variant-numeric:tabular-nums; color:var(--aws-ink); }
+.aw-sim p.aws-formula { margin:.8rem 0; line-height:1.65; font-size:.94rem; }
+.aw-sim .aws-figure { padding:.9rem; border:1px solid #d6e0ee; border-radius:1rem; background:#f2f6fc; }
+.aw-sim figcaption { font-size:1rem; color:var(--aws-ink); font-weight:670; line-height:1.35; }
+.aw-sim canvas { display:block; width:100%; }
+.aw-sim [data-stage] { height:clamp(285px,29vw,360px); }
+.aw-sim [data-plot] { height:clamp(200px,21vw,252px); margin-top:.35rem; }
+.aw-sim .aws-figure p { margin-top:.5rem; font-size:.9rem; }
+.aw-sim .aws-legend { display:flex; flex-wrap:wrap; gap:.3rem 1.05rem; font-size:.85rem; color:var(--aws-muted); }
+.aw-sim .aws-legend span { display:inline-flex; align-items:center; gap:.4rem; }
+.aw-sim .aws-legend i { display:block; width:1.6rem; height:0; border-bottom:2px dashed #7785bb; }
+.aw-sim .aws-legend b { display:block; width:.65rem; height:.65rem; background:#ffb248; border:1px solid #96511e; border-radius:100%; }
+.aw-sim details { margin-top:1rem; padding-top:.8rem; border-top:1px solid var(--aws-stroke); }
+.aw-sim summary { cursor:pointer; color:var(--aws-blue); font-size:.95rem; font-weight:630; }
+.aw-sim details p { margin-top:.45rem; max-width:96ch; font-size:.94rem; }
+.aw-sim .aws-choice, .aw-sim .aws-actions { display:flex; flex-wrap:wrap; gap:.45rem; margin:.55rem 0 1.1rem; }
+.aw-sim .aws-choice button, .aw-sim .aws-actions button, .aw-sim .aws-send {
+  border:1px solid #b5c4dc; border-radius:.62rem; background:#fff; color:var(--aws-ink); padding:.51rem .9rem; font-size:1rem; line-height:1.5; font-weight:620;
+}
+.aw-sim .aws-choice button[aria-pressed=true] { border-color:var(--aws-blue); box-shadow:inset 0 0 0 1px var(--aws-blue); color:#2c449b; background:#edf2ff; }
+.aw-sim .aws-actions { margin-bottom:.5rem; }
+.aw-sim .aws-actions .aws-main { background:var(--aws-blue); color:white; border-color:var(--aws-blue); }
+.aw-sim .aws-actions button:disabled, .aw-sim .aws-send:disabled { background:#f3f5f9; color:#66758a; border-color:#d5dce7; }
+.aw-sim .aws-actions button:hover:enabled, .aw-sim .aws-choice button:hover, .aw-sim .aws-send:hover:enabled { box-shadow:inset 0 0 0 1px var(--aws-blue); }
+.aw-sim .aws-send { color:var(--aws-blue); }
+.aw-sim p.aws-current { font-size:.96rem; font-variant-numeric:tabular-nums; font-weight:650; color:var(--aws-ink); margin:.65rem 0 1.15rem; }
+.aw-sim p.aws-help { margin-top:.45rem; font-size:.89rem; }
+.aw-sim .aws-live { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.aw-sim .nl-placement { margin-top:1.3rem; padding-top:1.1rem; border-top:1px solid var(--aws-stroke); }
+.aw-sim .nl-feedback { min-height:4.5em; margin-top:.7rem; color:#254c68; }
+.aw-sim .nl-progress { font-weight:700; margin-top:.7rem; }
+.aw-sim progress { width:100%; height:.65rem; accent-color:#3e58b3; display:block; margin:.6rem 0 1rem; }
+.aw-sim .nl-stage { display:block; width:100%; height:auto; max-height:550px; touch-action:none; user-select:none; }
+.aw-sim .nl-stage [data-supply] { cursor:grab; }
+.aw-sim .nl-stage:active [data-supply] { cursor:grabbing; }
+.aw-sim .nl-figure-head { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap; }
+.aw-sim .nl-guide { display:flex; align-items:center; gap:.4rem; font-size:.9rem; cursor:pointer; }
+.aw-sim .nl-guide input { accent-color:var(--aws-blue); width:1.1rem; height:1.1rem; }
+.aw-sim .nl-keyboard .aws-control { margin-top:.8rem; }
+.aw-sim .nl-warning { background:#fff3d9; border-left:3px solid #b47b22; padding:.75rem; color:#694919; }
+.aw-sim .nl-stage text { font:14px system-ui,sans-serif; fill:#425773; }
+.aw-sim .nl-results { margin-top:1.5rem; padding:1.25rem; border:1px solid #b8d6cb; border-radius:1rem; background:#f2faf7; }
+.aw-sim .nl-results h4 { margin:0 0 1rem; font-size:1.2rem; }
+.aw-sim .nl-record { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.aw-sim .nl-record dt { font-size:.875rem; color:var(--aws-muted); }
+.aw-sim .nl-record dd { font-size:1.1rem; font-weight:700; }
+.aw-sim .nl-calculated { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1.2rem 0; padding-top:1rem; border-top:1px solid #c3dcd2; }
+.aw-sim .nl-calculated span,.aw-sim .nl-calculated strong { display:block; }
+.aw-sim .nl-calculated strong { color:#225c50; font-size:clamp(1.6rem,3vw,2.2rem); }
+.aw-sim .nl-calculated small { font-size:1rem; }
+.aw-sim .nl-results p + p { margin-top:.6rem; }
+.aw-sim .nl-falling { animation:nl-fall .65s ease-in forwards; }
+@keyframes nl-fall { to { transform:translateY(100px); opacity:0; } }
+@media(prefers-reduced-motion:reduce) { .aw-sim .nl-falling { animation:none; opacity:.35; } }
+@media(max-width:760px) { .aw-sim .nl-record { grid-template-columns:1fr 1fr; } }
+@media(max-width:760px) {
+  .aw-sim .aws-grid { grid-template-columns:1fr; }
+  .aw-sim [data-stage] { height:286px; }
+  .aw-sim [data-plot] { height:200px; }
+}
+@media(max-width:375px) {
+  .aw-sim .aws-block { padding:.85rem; }
+  .aw-sim .aws-figure { padding:.65rem; }
+}
