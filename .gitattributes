@@ -1,0 +1,4 @@
+*.png binary
+*.zip binary
+*.ino -text
+*.hex -text
