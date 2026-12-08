@@ -1,0 +1,12 @@
+Acoustic levitation firmware for Arduino Uno R3
+
+The sketch reproduces the Timer1 setting and complementary A0-A5 outputs used in the National Dong Hwa University physics experiment.
+https://sites.google.com/gms.ndhu.edu.tw/iots/semester-ii/2-9-acoustic-levitation/programming-codes
+
+The board image includes portions of Arduino AVR Core, version 1.8.6, licensed under GNU LGPL version 2.1 or later. The core includes copyright (c) 2005-2013 Arduino Team and copyright (c) 2005-2006 David A. Mellis. Original notices accompany the source files.
+https://github.com/arduino/ArduinoCore-avr/tree/1.8.6
+
+The AVR startup code and headers are provided by AVR-LibC under its modified BSD licenses. The source bundle contains the copyright notices, conditions, and disclaimers.
+https://github.com/avrdudes/avr-libc
+
+Download firmware-sources.zip from this directory to obtain the course sketch, Arduino AVR core and Uno variant sources, and license texts. To rebuild, open AcousticLevitation/AcousticLevitation.ino in the Arduino IDE with Arduino AVR Boards 1.8.6 and select Arduino Uno. The embedded build uses avr-gcc 7.3.0-atmel3.6.1-arduino7. Modified sketches or cores can be rebuilt and uploaded in Arduino IDE. The binary was generated without a bootloader.
